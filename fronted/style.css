@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+form {
+  background-color: #f3f3f3;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 520px;
+  max-width: 600px;
+  margin: 0 auto;
+  margin-top: 20px;
+  border: solid 1px #e7e6e6;
+  border-radius: 12px;
+  padding: 18px;
+}
+form div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+form label {
+  font-weight: bold;
+  cursor: pointer;
+}
+form input,
+form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+  line-height: 1.5;
+  outline: none;
+}
+.generos {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid 1px transparent;
+}
+.generos div {
+  display: flex;
+  flex-direction: row;
+}
+.checkbox-line {
+  display: flex;
+  flex-direction: row;
+}
+.btn {
+  background: #444444;
+  color: #fff;
+  border: solid 1px #444444;
+  border-radius: 6px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  font-family: inherit;
+  display: inline-block;
+}
+.btn--sm {
+  padding: 0.5rem;
+}
+.btn--boder {
+  background-color: #f3f3f3;
+  border: solid 1px #444444;
+  color: #444444;
+}
+.btn--danger {
+  background-color: #e92323;
+  border: solid 1px #e92323;
+}
+.error {
+  border: solid 1px red;
+}
+#usuarios {
+  padding-bottom: 14px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #f3f3f3;
+  width: 520px;
+  max-width: 600px;
+  margin: 0 auto;
+  margin-top: 20px;
+  border: solid 1px #e7e6e6;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.card__header {
+  display: flex;
+  justify-content: end;
+}
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card__body > div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed #cdcaca;
+  padding-bottom: 8px;
+}
+.card__footer {
+  display: flex;
+  justify-content: end;
+}
+
+.eliminando {
+  opacity: 0 !important;
+  transform: scale(0.95);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    margin 0.3s ease;
+  pointer-events: none;
+}
